@@ -39,12 +39,8 @@ Make sure you have Python installed.
 
 ## ☁️ Deployment (Free on Hugging Face Spaces)
 This application is fully optimized to run on **Hugging Face Spaces**, which provides a generous free tier of 16GB RAM (perfect for heavy models like YOLO).
-
-1. Go to [Hugging Face Spaces](https://huggingface.co/spaces) and create a new Space.
-2. Choose **Streamlit** as the SDK.
-3. Upload all the files from this repository (or link it to your GitHub).
-4. The space will build automatically and host your app for free!
-
+<h1>Link:</h1>
+https://real-time--crowd--behaviour-monitoring-cswq3m32tefj7vxeakjfec.streamlit.app/
 ## 🛠️ Technologies Used
 - **Frontend/Backend**: Streamlit
 - **Computer Vision**: OpenCV (`cv2`)

@@ -41,6 +41,7 @@ Make sure you have Python installed.
 This application is fully optimized to run on **Hugging Face Spaces**, which provides a generous free tier of 16GB RAM (perfect for heavy models like YOLO).
 <h1>Link:</h1>
 https://real-time--crowd--behaviour-monitoring-cswq3m32tefj7vxeakjfec.streamlit.app/
+
 ## 🛠️ Technologies Used
 - **Frontend/Backend**: Streamlit
 - **Computer Vision**: OpenCV (`cv2`)

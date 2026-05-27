@@ -1,0 +1,13 @@
+*.mp4
+*.avi
+*.pdf
+*.docx
+*.weights
+__pycache__/
+.env
+.venv
+env/
+venv/
+.pytest_cache/
+.DS_Store
+.sixth/
